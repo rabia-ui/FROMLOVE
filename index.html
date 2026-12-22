@@ -160,7 +160,7 @@ function sayYes(){if(done)return;done=true;clearInterval(auto);show('install');c
   setTimeout(()=>{show('love');burst(90);chime([523,659,784,1046,1318]);const start=Date.now();
     const tick=()=>$('timer').textContent='💞 Loving you for '+((Date.now()-start)/1000|0)+' seconds… and counting';tick();setInterval(tick,1000)},4400)}
 $('yes').onclick=sayYes;
-$('hug').onclick=()=>{burst(40);chime([659,784,988]);toast(pick(["Hug delivered 🤗","Hug received by Gonchu 💞","Ullu has been hugged 🦉❤️"]))};
+$('hug').onclick=()=>{burst(40);chime([659,784,988]);toast(pick(["Hug delivered 🤗","Hug received by Baby  💞","Your Ali  has been hugged 🦉❤️"]))};
 addEventListener('keydown',e=>{if(e.key.toLowerCase()==='y'&&$('main').classList.contains('on'))sayYes()});
 </script>
 </body>
